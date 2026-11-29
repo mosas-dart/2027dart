@@ -1,3 +1,6 @@
 [submodule "host"]
 	path = host
 	url = https://github.com/mosas-dart/2027dart-host.git
+[submodule "firmware"]
+	path = firmware
+	url = https://github.com/mosas-dart/2027dart-firmware.git
